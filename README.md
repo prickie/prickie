@@ -1,6 +1,6 @@
 # Hi, I'm Priscila 👋
 
-**Senior Product Designer who codes.** For 10+ years I've designed complex products in FinTech, AI, and crypto, and I make them feel simple for the people who use them.
+**Senior Product Designer and UX Engineer.** For 10+ years I've designed complex products in FinTech, AI, and crypto, and I make them feel simple for the people who use them.
 
 - 🎨 I design AI and data-heavy products, from real-time dashboards and ML-powered tools to decision workflows people can trust.
 - 📈 I'm an active trader across equities, options, futures, and crypto. I build market scanners, backtests, and on-chain analytics.
